@@ -1,70 +1,83 @@
-# 👋 Hi, I'm Mohamed Abdel Halim  
-### Flutter Developer | Instructor | Open-Source Enthusiast  
+# Hi, I'm Mohamed Abdel Halim
 
-📧 **Email:** [mohamedhalem909@gmail.com](mailto:mohamedhalem909@gmail.com)  
-📞 **Phone:** +20 101 842 9247  
-🔗 **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/mohamed-halim990/)  
-🌐 **Portfolio:** [Portfolio](https://xxhalemxx.github.io/portfolio/)  
+### Flutter Developer | Mobile & Full-Stack
+
+📧 [mohamedhalem909@gmail.com](mailto:mohamedhalem909@gmail.com) · 🔗 [LinkedIn](https://www.linkedin.com/in/mohamed-halim990/) · 🌐 [Portfolio](https://xxhalemxx.github.io/portfolio/)
 
 ---
 
-## � About Me  
-I’m a passionate **Flutter Developer** with a Bachelor’s in Computer Science and experience in building cross-platform mobile applications. I love teaching coding, contributing to open-source projects, and solving real-world problems through clean, efficient software. My expertise spans **Flutter, Firebase, REST APIs, and UI/UX design**.  
+## About me
+
+I build production mobile and web apps, mainly with **Flutter**. My focus is offline-first and real-time applications for healthcare, marketplaces, and community platforms, using **Supabase, Firebase, and PowerSync**. I also ship full-stack features with **React, TypeScript, PostgreSQL, and Stripe**, and I'm currently learning back-end development with **Spring Boot**.
+
+Most of my recent work is client work in private repositories, so the public repos here are older practice projects.
 
 ---
 
-## 🎓 Education  
-**Tanta University**  
-*Bachelor of Science in Computer Science* (July 2023)  
-- **Grade:** Excellent  
+## Experience
+
+### Flutter Developer @ Red Software *(Sep 2025 – Present)*
+- Build and ship client apps end to end across Flutter, FlutterFlow, and React, from data model to store release.
+- Architect offline-first apps for healthcare workflows with Supabase, PowerSync, and Firebase.
+- Design PostgreSQL schemas, row-level security, RPCs, and Edge Functions, and integrate Stripe payments, push notifications, and social sign-in.
+
+### Coding Instructor (Flutter) @ [iSchool](https://www.ischooltech.com/eg/home) *(Mar 2025 – Aug 2025)*
+- Taught Flutter, web fundamentals, and game development to 50+ students.
+
+### Flutter Developer Intern @ [Deolang](https://deolang.com) *(Jan 2025 – Mar 2025)*
+- Built cross-platform features for iOS and Android, wrote tests, and automated CI/CD with GitHub Actions and Fastlane.
 
 ---
 
-## 💼 Professional Experience  
+## Recent projects (private repositories)
 
-### **Coding Instructor (Flutter)** @ [iSchool](https://www.ischooltech.com/eg/home) *(Mar 2024 - Present)*  
-- Teach **Flutter app development**, web dev (HTML/CSS/JS), and game dev (Unity/Godot).  
-- Guide students in building real-world projects with best practices in **software architecture**.  
+### 🩺 Health Matters *(Oct – Dec 2026, on Google Play)*
+Health community forum with badge-verified professionals, a directory of professionals and practices, invite-only reviews, and push notifications.
+**Tech:** Flutter, BLoC, Clean Architecture, Supabase, OneSignal, Codemagic
 
-### **Flutter Developer Intern** @ [Deolang](https://deolang.com) *(Dec 2024)*  
-- Developed high-performance iOS/Android apps with **Firebase & REST APIs**.  
-- Optimized codebase for maintainability and resolved critical bugs.  
+### 🚗 AMSTUCK *(Oct – Dec 2026, web, Android, iOS)*
+UK roadside-assistance marketplace for customers, partners, fleet managers, and admins, with Stripe payments and an AI support assistant.
+**Tech:** React, TypeScript, Tailwind, Supabase, Stripe, Capacitor, Claude API
 
----
+### 🏠 DomCare *(Mar – Jun 2026, mobile app and web dashboard)*
+Domiciliary care platform: carer app with medication administration, NFC verification, GPS tracking, and offline sync, plus an admin dashboard for rota scheduling.
+**Tech:** Flutter, PowerSync, Supabase, Firebase
 
-## 🛠 Projects  
+### 👥 ManagEasy *(Dec 2025 – Present, web and mobile)*
+Community management platform with events, teams, store, chat, and payments.
+**Tech:** Flutter, Firebase, Cloud Functions, Stripe Connect
 
-### 📱 **ChitChat** *(Jun 2025)*  
-A real-time messaging app with **WebRTC calls, Firebase Auth, and Supabase storage**.  
-- Features: Offline support, media sharing, profile customization.  
-- **Tech:** Flutter, Firebase, WebRTC.  
-
-### ✅ **EraaTask** *(Mar 2025)*  
-Task management app with **offline sync** via EraaSoft’s API.  
-- Features: Persistent login, smart task categorization.  
-- **Tech:** Flutter, REST API, SQLite.  
-
-### ❓ **Quizify** *(Jan 2025)*  
-Dynamic quiz app with **real-time scoring** and Figma-based UI.  
-- **Tech:** Flutter, API integration, Firebase.  
-
-### 📊 **E-sheet** *(Jun 2023)*  
-Attendance tracker using **hotspot-based P2P communication**.  
-- Features: Excel import/export, CRUD operations.  
-- **Tech:** Flutter, Clean Architecture.  
-
-[🔗 **View All Projects**](https://github.com/xXhalemXx?tab=repositories)  
+### 🅿️ Park My Whip *(Nov 2025)*
+Multi-tenant parking enforcement system with a 6-phase violation workflow across three apps.
+**Tech:** Flutter, Supabase, Clean Architecture, BLoC
 
 ---
 
-## 🔧 Technical Skills  
-- **Languages:** Dart, C++, Python, JavaScript, Kotlin  
-- **Frameworks:** Flutter, FlutterFlow, Unity, Godot  
-- **Backend:** Firebase, REST APIs, Cloud Firestore  
-- **Tools:** Git, Figma, Postman, Android Studio  
-- **Other:** Linux, Agile, Problem Solving  
+## Public projects
+
+- [**corebank**](https://github.com/xXhalemXx/corebank): Spring Boot banking API (learning project, in progress)
+- [**ChitChat**](https://github.com/xXhalemXx/chitchat): real-time messaging app with WebRTC calls, Firebase Auth, and Supabase storage
+- [**E-sheet**](https://github.com/xXhalemXx/E-sheet): attendance tracker using hotspot-based peer-to-peer communication
+
+[View all repositories](https://github.com/xXhalemXx?tab=repositories)
 
 ---
 
-### 🤝 Let’s Connect!  
-I’m open to collaborations on **Flutter projects** and tech discussions. Reach out via [email](mailto:mohamedhalem909@gmail.com) or LinkedIn!  
+## Skills
+
+- **Mobile:** Flutter, Dart, FlutterFlow, BLoC, Provider, GoRouter, Clean Architecture, Capacitor
+- **Backend:** Supabase (PostgreSQL, row-level security, Edge Functions), Firebase (Firestore, Cloud Functions), PowerSync, REST APIs
+- **Web:** React, TypeScript, Tailwind CSS, Vite, Flutter Web
+- **Integrations:** Stripe, OneSignal, Google and Apple sign-in, maps and geolocation, NFC, WebRTC, Claude API
+- **Tools:** Git, GitHub Actions, Codemagic, Fastlane, Crashlytics, Postman, Figma
+- **Languages:** Dart, TypeScript, JavaScript, SQL, Kotlin, Python, Java
+
+---
+
+## Education
+
+**Tanta University**, Bachelor of Science in Computer Science *(Sep 2019 – Jul 2023)*, Excellent (First Class Honours)
+
+---
+
+Open to Flutter and mobile roles. Reach me by [email](mailto:mohamedhalem909@gmail.com) or [LinkedIn](https://www.linkedin.com/in/mohamed-halim990/).
